@@ -1,0 +1,8 @@
+{
+  "name": "SHO",
+  "author": "_Slunk",
+  "version": "1.0.1",
+  "main": "mod.js",
+  "license": "GNU GPLv3",
+  "sptVersion": "~3.11"
+}
